@@ -1,0 +1,33 @@
+
+
+
+#include <iostream>
+
+using namespace std;
+
+
+int main(){
+
+ int a;
+  cout << "enter the numbers here : =";
+  cin >> a;
+
+int b;
+cout << "enter the number here : = " ; 
+cin >> b ;
+ 
+cout << " sum is : = " << a+b <<endl; 
+cout << "defrance is = :" << a-b <<endl;
+
+cout << "produce is =: " <<a*b <<endl;
+
+cout << " reminder is = : " << a/b <<endl;
+
+
+
+
+
+return 0;
+
+
+}
