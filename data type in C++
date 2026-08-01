@@ -1,0 +1,90 @@
+#include <iostream>
+
+using namespace std;
+
+
+int main(){
+
+float a =2.32;
+
+cout << a;
+
+bool isme = 100;
+bool value = isme;
+
+cout<<isme;
+
+double a = 10000;
+
+double value = 'a';
+
+float a= 10;
+float value  =a;
+
+
+
+car grade = 'a';
+
+grade = grade ;
+
+cout<< grade;h
+
+int age;
+cout<< "Enter the age :";
+cin >> age;\
+
+cout << "your age is "  << age  <<endl;
+
+return 0;
+  
+
+
+int a =11 ; int b = 8;
+
+
+
+cout<<"diffrance is = " << a-b << endl;
+
+cout<< "produce is =" << a*b <<endl;
+
+cout << "modulo is = " << a%b;
+
+cout << (3>4)   <<endl;
+
+int a = 7;
+
+double  b = 2;
+ cout << (7 / (double ) 2) <<endl;
+
+cout << ( !4>=3) <<endl; 
+
+cout << ( 5!=9) <<endl; 
+
+cout << ( !7<8) <<endl; 
+
+ int a,b;
+ cout <<"enter the a :";
+cin>> a ;
+
+
+cout << "enter the b :";
+cin>> b;
+
+cout << "sum is = :" << a+b ;
+
+int a = 2;
+
+
+cout << b ;
+
+int a= 20;
+ int b = a; 
+cout << "b is = :" <<endl;
+
+cout << a;
+
+
+
+
+
+}
